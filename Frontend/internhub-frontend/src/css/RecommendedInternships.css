@@ -1,0 +1,77 @@
+.recommended-section{
+
+    margin-top:40px;
+
+}
+
+.internship-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    height:100%;
+
+}
+
+.internship-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.company-logo{
+
+    width:65px;
+
+    height:65px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.internship-card h5{
+
+    font-weight:700;
+
+}
+
+.internship-card p{
+
+    color:#64748b;
+
+    margin-bottom:8px;
+
+}
+
+.internship-card button{
+
+    margin-top:15px;
+
+    border-radius:10px;
+
+}

@@ -1,0 +1,20 @@
+.internship-card{
+    border:none;
+    border-radius:18px;
+    transition:.35s;
+    overflow:hidden;
+}
+
+.internship-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.company-name{
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.apply-btn{
+    border-radius:30px;
+}

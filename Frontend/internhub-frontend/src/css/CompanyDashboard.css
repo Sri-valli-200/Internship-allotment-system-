@@ -1,0 +1,225 @@
+.company-dashboard{
+    min-height:100vh;
+    background:#f5f7fb;
+    padding:30px;
+    font-family:Arial;
+}
+
+
+/* Header */
+
+.company-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:white;
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+
+.logout-btn{
+
+    background:#e63946;
+    color:white;
+
+    border:none;
+    padding:10px 20px;
+
+    border-radius:8px;
+
+}
+
+
+
+/* Profile */
+
+
+.company-profile{
+
+    margin-top:25px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+}
+
+
+.company-profile img{
+
+    width:100px;
+    height:100px;
+
+    border-radius:50%;
+
+}
+
+
+
+/* Statistics */
+
+
+.stats{
+
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+
+
+.card h2{
+
+    color:#2563eb;
+
+}
+
+
+
+/* Buttons */
+
+
+.actions{
+
+    margin-top:30px;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+.actions button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+
+
+/* Internship */
+
+
+.internship-section{
+
+    margin-top:35px;
+
+}
+
+
+.internship-card{
+
+
+    background:white;
+
+    padding:20px;
+
+    margin-top:15px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+}
+
+
+
+.internship-card button{
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+}
+
+
+
+
+@media(max-width:900px){
+
+.stats{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+}
+
+
+@media(max-width:600px){
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+
+.actions{
+
+flex-direction:column;
+
+}
+
+}

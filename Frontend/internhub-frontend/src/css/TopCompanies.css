@@ -1,0 +1,91 @@
+/* Section */
+section {
+    background: #f8f9fa;
+}
+
+/* Heading */
+h2 {
+    color: #1f2937;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+/* Card */
+.card {
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Body */
+.card-body {
+    padding: 30px 20px;
+}
+
+/* Company Name */
+.card-body h4 {
+    color: #0d6efd;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Location */
+.card-body p {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #6c757d;
+}
+
+/* Open Positions */
+.card-body h6 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.card-body button {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.card-body button:hover {
+    background: #084298;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .card-body h4 {
+        font-size: 1.4rem;
+    }
+
+    .card-body h6 {
+        font-size: 1rem;
+    }
+
+    .card-body button {
+        width: 100%;
+    }
+}

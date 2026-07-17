@@ -1,0 +1,96 @@
+/* Page Background */
+.company-jobs {
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 40px 20px;
+}
+
+/* Heading */
+.company-jobs h1 {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 40px;
+}
+
+/* Job Card */
+.job-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px;
+    margin: 25px auto;
+    max-width: 800px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.job-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Job Title */
+.job-card h2 {
+    font-size: 2.2rem;
+    color: #17345f;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Location */
+.location {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+.skills {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Apply Button */
+.apply-btn {
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.apply-btn:hover {
+    background: #084298;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+    .company-jobs h1{
+        font-size:2.2rem;
+    }
+
+    .job-card{
+        padding:20px;
+    }
+
+    .job-card h2{
+        font-size:1.8rem;
+    }
+
+    .skills{
+        font-size:18px;
+    }
+
+    .apply-btn{
+        width:100%;
+    }
+
+}
